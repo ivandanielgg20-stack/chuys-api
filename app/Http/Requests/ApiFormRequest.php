@@ -26,6 +26,10 @@ abstract  class ApiFormRequest extends FormRequest
             'email' => 'El campo :attribute debe ser un correo válido.',
             'unique' => 'El :attribute ya está registrado.',
             'confirmed' => 'La confirmación de :attribute no coincide.',
+            'in' => 'El valor de :attribute no es válido.',
+            'array' => 'El campo :attribute debe ser una lista.',
+            'required_if' => 'El campo :attribute es obligatorio cuando :other es :value.',
+            'distinct' => 'El campo :attribute tiene valores repetidos.',
 
         ];
 
